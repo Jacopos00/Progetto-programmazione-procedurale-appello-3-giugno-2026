@@ -2,11 +2,11 @@
 # Progetto-finale-2025-Cosestrane
 Progetto finale Programmazione Procedurale UniPG Informatica
 
-## Nome: 
+## Nome: Jacopo
 
-## Cognome: 
+## Cognome: Faedda
 
-## Matricola:
+## Matricola: 380918
 
 ## Commenti/modifiche al progetto:
 
